@@ -1,0 +1,7 @@
+interface:
+  display_name: "Hydrogen Code Review"
+  short_description: "Independent code review with Gemini Hydrogen"
+  default_prompt: "Use $hydrogen-review to review my current changes and validate the findings."
+
+policy:
+  allow_implicit_invocation: false

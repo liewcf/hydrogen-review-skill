@@ -1,5 +1,9 @@
 # Hydrogen Review
 
+**Hydrogen Review was retired on November 30, 2026.** Google’s Antigravity FAQ says consumer plans do not support running `agy -p` inside third-party coding agents such as Codex. If you installed this skill, stop using it with a consumer Antigravity plan. A Gemini API version is on hold. [Google Antigravity FAQ](https://antigravity.google/docs/faq/#can-i-use-antigravity-cli-headless-mode-in-third-party-coding-agents-or-automate-account-switching)
+
+The original setup and usage instructions below are kept for reference.
+
 Hydrogen Review is a Codex skill that asks Gemini 4 Hydrogen High for a second code review through Antigravity CLI (`agy`). Codex checks Gemini's findings against your code before reporting them. A review is read-only.
 
 ## Why use Hydrogen Review?
